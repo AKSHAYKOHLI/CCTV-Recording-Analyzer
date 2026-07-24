@@ -6,6 +6,48 @@ The application scans CCTV recording folders, extracts recording metadata using 
 
 ---
 
+![Dashboard](images/dashboard.png)
+
+---
+
+## Application Preview
+
+The following screenshots demonstrate the application's interface, dashboard, query panel, and intelligent analytics modules.
+
+---
+
+# Screenshots
+
+## Database & Analysis Summary
+
+![Summary Panel](images/summary-panel.png)
+
+---
+
+## Query Panel
+
+![Query Panel](images/query-panel.png)
+
+---
+
+## Analytics Overview
+
+![Analytics Overview](images/analytics-overview.png)
+
+---
+
+## Motion Activity & Storage Forecast
+
+![Motion Activity & Storage Forecast](images/motion-storage.png)
+
+---
+
+## Camera Utilization & Duration Consistency
+
+![Camera Utilization & Duration Consistency](images/utilization-consistency.png)
+
+---
+
 # Features
 
 ## Recording Analysis
@@ -177,4 +219,4 @@ RecordingRoot/
 
 MIT Manipal
 
-GitHub: https://github.com/AKSHAYKOHLI
+GitHub: **https://github.com/AKSHAYKOHLI**
