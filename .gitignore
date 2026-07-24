@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# Build Output
+build/
+dist/
+
+# Logs
+logs/
+
+# FFmpeg
+ffmpeg/
+
+# Test Recordings
+*Recordings/
+TestRecs/
+
+# VS Code
+.vscode/
+
+# PyInstaller
+*.spec.bak
+
+# OS
+Thumbs.db
+.DS_Store
+
+*.code-workspace
